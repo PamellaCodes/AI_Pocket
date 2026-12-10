@@ -1,0 +1,14 @@
+# Rahasia dan data pribadi: jangan pernah di-commit
+.env
+cloud-variables.txt
+reminders.db
+*.wav
+generated_audio/
+
+# File cadangan dan hasil build
+app.py.before-*
+cloud-bundle/
+__pycache__/
+.venv/
+.venv_baru/
+.DS_Store

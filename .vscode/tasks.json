@@ -1,0 +1,18 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "PocketAI: Run Server",
+      "type": "process",
+      "command": "/Users/pamellazahara/.venvs/pocket-server-recovery/bin/python",
+      "args": [
+        "-u",
+        "app.py"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    }
+  ]
+}
